@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Detalles del propietario</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html" class="activo">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <button>Cerrar sesión</button>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Detalles del propietario</h1>
+
+            <p>Consulta la información y las propiedades asociadas.</p>
+
+        </section>
+
+
+        <!-- RESUMEN DEL PROPIETARIO -->
+        <section class="seccion">
+
+            <div class="propietario-resumen">
+
+                <div class="propietario-avatar">
+                    <span>JP</span>
+                </div>
+
+                <div class="propietario-identidad">
+
+                    <h2>Juan Pérez López</h2>
+
+                    <p>Clave: PROP001</p>
+
+                    <span class="estado disponible">
+                        Propietario activo
+                    </span>
+
+                </div>
+
+                <div class="propietario-acciones">
+
+                    <a href="propietarios.html" class="btn-secundario">
+                        Regresar
+                    </a>
+
+                    <a href="#" class="btn-principal">
+                        Editar información
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION PERSONAL -->
+        <section class="seccion">
+
+            <h2>Información personal</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Nombre completo</span>
+                    <strong>Juan Pérez López</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Teléfono</span>
+                    <strong>667 123 4567</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Correo electrónico</span>
+                    <strong>juan@ejemplo.com</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>RFC</span>
+                    <strong>PELJ850315ABC</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de identificación</span>
+                    <strong>INE</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Clave del propietario</span>
+                    <strong>PROP001</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOMICILIO -->
+        <section class="seccion">
+
+            <h2>Domicilio del propietario</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Calle y número</span>
+                    <strong>Av. Álvaro Obregón 125</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Colonia</span>
+                    <strong>Centro</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Ciudad</span>
+                    <strong>Culiacán</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Código postal</span>
+                    <strong>80000</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPIEDADES ASOCIADAS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Propiedades asociadas</h2>
+                    <p>Inmuebles registrados a nombre del propietario.</p>
+                </div>
+
+                <span class="contador-propiedades">
+                    1 propiedad
+                </span>
+
+            </div>
+
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Propiedad</th>
+                            <th>Operación</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>CASA001</td>
+
+                            <td>Casa residencial</td>
+
+                            <td>
+                                <span class="operacion venta">
+                                    Venta
+                                </span>
+                            </td>
+
+                            <td>$2,500,000</td>
+
+                            <td>
+                                <span class="estado disponible">
+                                    Disponible
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_propiedad.html?id=CASA001"
+                                   class="btn-tabla">
+                                    Ver propiedad
+                                </a>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVACIONES -->
+        <section class="seccion">
+
+            <h2>Observaciones</h2>
+
+            <div class="observaciones-propietario">
+
+                <p>
+                    Propietario interesado en vender su inmueble.
+                    Documentación inicial recibida y pendiente de
+                    completar el expediente.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION DE REGISTRO -->
+        <section class="seccion">
+
+            <h2>Información de registro</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Fecha de registro</span>
+                    <strong>15/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong>Asesor CasaFast</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Gestión de prospectos</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html" class="activo">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <button>Cerrar sesión</button>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <div>
+                <h1>Gestión de prospectos</h1>
+                <p>Consulta y administra los clientes interesados en los inmuebles.</p>
+            </div>
+            <BR></BR>
+            <a href="reg_prospecto.html" class="btn-principal">
+                + Registrar prospecto
+            </a>
+
+        </section>
+
+
+        <!-- ESTADISTICAS -->
+        <section class="estadisticas">
+
+            <div class="tarjeta">
+                <h3>Total de prospectos</h3>
+                <p class="numero">12</p>
+                <span>Registrados</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Interesados en compra</h3>
+                <p class="numero">7</p>
+                <span>Compra de inmuebles</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Interesados en renta</h3>
+                <p class="numero">5</p>
+                <span>Arrendamiento</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>En seguimiento</h3>
+                <p class="numero">8</p>
+                <span>Contactos pendientes</span>
+            </div>
+
+        </section>
+
+
+        <!-- BUSCADOR Y FILTROS -->
+        <section class="seccion">
+
+            <h2>Buscar prospectos</h2>
+
+            <p>Filtra los prospectos por nombre, operación o estado.</p>
+
+            <div class="filtros">
+
+                <div class="campo">
+                    <label>Nombre o contacto</label>
+                    <input
+                        type="text"
+                        id="buscarProspecto"
+                        placeholder="Buscar prospecto..."
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Tipo de interés</label>
+
+                    <select id="filtroOperacion">
+                        <option value="">Todos</option>
+                        <option value="Compra">Compra</option>
+                        <option value="Renta">Renta</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Estado</label>
+
+                    <select id="filtroEstado">
+                        <option value="">Todos</option>
+                        <option value="Nuevo">Nuevo</option>
+                        <option value="En seguimiento">En seguimiento</option>
+                        <option value="Interesado">Interesado</option>
+                        <option value="Convertido">Convertido</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE PROSPECTOS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Prospectos registrados</h2>
+                    <p>Consulta la información de tus clientes potenciales.</p>
+                </div>
+
+            </div>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Nombre completo</th>
+                            <th>Teléfono</th>
+                            <th>Interés</th>
+                            <th>Presupuesto</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr data-operacion="Compra" data-estado="En seguimiento">
+
+                            <td>PROS001</td>
+                            <td>Roberto Sánchez</td>
+                            <td>667 111 2233</td>
+                            <td>Compra</td>
+                            <td>$2,500,000</td>
+
+                            <td>
+                                <span class="estado pendiente">
+                                    En seguimiento
+                                </span>
+                            </td>
+
+                            <td>
+                                <!-- Roberto -->
+                                <a href="det_prospecto.html?id=PROS001" class="btn-tabla">
+                                Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr data-operacion="Renta" data-estado="Nuevo">
+
+                            <td>PROS002</td>
+                            <td>Laura Martínez</td>
+                            <td>667 222 3344</td>
+                            <td>Renta</td>
+                            <td>$10,000 / mes</td>
+
+                            <td>
+                                <span class="estado pendiente">
+                                    Nuevo
+                                </span>
+                            </td>
+
+                            <td>
+                                <!-- Laura -->
+                                <a href="det_prospecto.html?id=PROS002" class="btn-tabla">
+                                Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr data-operacion="Compra" data-estado="Interesado">
+
+                            <td>PROS003</td>
+                            <td>Gabriela Torres</td>
+                            <td>667 333 4455</td>
+                            <td>Compra</td>
+                            <td>$1,800,000</td>
+
+                            <td>
+                                <span class="estado confirmada">
+                                    Interesado
+                                </span>
+                            </td>
+
+                            <td>
+                                <!-- Gabriela -->
+                                <a href="det_prospecto.html?id=PROS003" class="btn-tabla">
+                                Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr data-operacion="Renta" data-estado="Convertido">
+
+                            <td>PROS004</td>
+                            <td>Andrés Ramírez</td>
+                            <td>667 444 5566</td>
+                            <td>Renta</td>
+                            <td>$8,000 / mes</td>
+
+                            <td>
+                                <span class="estado disponible">
+                                    Convertido
+                                </span>
+                            </td>
+
+                            <td>
+                                <!-- Andrés -->
+                                <a href="det_prospecto.html?id=PROS004" class="btn-tabla">
+                                Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Propietarios</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body>
+
+    <!-- MENÚ SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html" class="activo">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <button type="button">Cerrar sesión</button>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado-modulo">
+
+            <div>
+                <h2>Gestión de propietarios</h2>
+
+                <p>
+                    Consulta y administra la información
+                    de los propietarios registrados.
+                </p>
+            </div>
+
+            <a href="reg_propietario.html" class="btn-principal">
+                + Registrar propietario
+            </a>
+
+        </section>
+
+
+        <!-- ESTADÍSTICAS -->
+        <section class="estadisticas">
+
+            <div class="tarjeta">
+                <h3>Total de propietarios</h3>
+                <p class="numero">3</p>
+                <span>Registrados</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Con propiedades</h3>
+                <p class="numero">3</p>
+                <span>Propietarios activos</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Propiedades registradas</h3>
+                <p class="numero">3</p>
+                <span>En cartera</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Sin propiedades</h3>
+                <p class="numero">0</p>
+                <span>Sin inmuebles asociados</span>
+            </div>
+
+        </section>
+
+
+        <!-- BUSCADOR -->
+        <section class="contenedor-filtros">
+
+            <div class="filtros-titulo">
+                <h3>Buscar propietarios</h3>
+
+                <p>
+                    Busca por nombre, teléfono o correo electrónico.
+                </p>
+            </div>
+
+            <div class="filtros-contenido">
+
+                <div class="filtro-busqueda">
+                    <label for="buscarPropietario">
+                        Nombre o información de contacto
+                    </label>
+
+                    <input
+                        type="text"
+                        id="buscarPropietario"
+                        placeholder="Buscar propietario...">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE PROPIETARIOS -->
+        <section class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Clave</th>
+                        <th>Nombre completo</th>
+                        <th>Teléfono</th>
+                        <th>Correo electrónico</th>
+                        <th>Propiedades</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaPropietarios">
+
+                    <tr>
+                        <td>PROP001</td>
+                        <td>Juan Pérez López</td>
+                        <td>667 123 4567</td>
+                        <td>juan@ejemplo.com</td>
+                        <td>1</td>
+                        <td>
+                            <a href="det_propietario.html?id=PROP001"
+                               class="btn-detalles">
+                                Ver detalles
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>PROP002</td>
+                        <td>María López</td>
+                        <td>667 987 6543</td>
+                        <td>maria@ejemplo.com</td>
+                        <td>1</td>
+                        <td>
+                            <a href="det_propietario.html?id=PROP002"
+                               class="btn-detalles">
+                                Ver detalles
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>PROP003</td>
+                        <td>Carlos Ramírez</td>
+                        <td>667 555 1234</td>
+                        <td>carlos@ejemplo.com</td>
+                        <td>1</td>
+                        <td>
+                            <a href="det_propietario.html?id=PROP003"
+                               class="btn-detalles">
+                                Ver detalles
+                            </a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="../../js/propietarios.js"></script>
+
+</body>
+</html>

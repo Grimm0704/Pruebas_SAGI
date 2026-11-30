@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Gestión de operaciones</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html" class="activo">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <button>Cerrar sesión</button>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado encabezado-prospectos">
+
+            <div>
+                <h1>Gestión de operaciones</h1>
+                <p>Administra y consulta las operaciones de venta y renta de inmuebles.</p>
+            </div>
+
+        </section>
+
+
+        <!-- RESUMEN DE OPERACIONES -->
+        <section class="estadisticas">
+
+            <div class="tarjeta-estadistica">
+                <span>Total de operaciones</span>
+                <h2 id="totalOperaciones">5</h2>
+                <p>Registradas</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>En proceso</span>
+                <h2 id="operacionesProceso">2</h2>
+                <p>Operaciones activas</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>Pendientes de documentación</span>
+                <h2 id="operacionesPendientes">1</h2>
+                <p>Requieren atención</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>Concluidas</span>
+                <h2 id="operacionesConcluidas">1</h2>
+                <p>Operaciones finalizadas</p>
+            </div>
+
+        </section>
+
+
+        <!-- FILTROS -->
+        <section class="seccion">
+
+            <h2>Consultar operaciones</h2>
+
+            <div class="filtros">
+
+                <div class="campo">
+                    <label for="buscarOperacion">Buscar operación</label>
+
+                    <input
+                        type="text"
+                        id="buscarOperacion"
+                        placeholder="Buscar por cliente, propiedad o clave">
+                </div>
+
+
+                <div class="campo">
+                    <label for="filtroTipoOperacion">Tipo de operación</label>
+
+                    <select id="filtroTipoOperacion">
+
+                        <option value="">Todos</option>
+                        <option value="Venta">Venta</option>
+                        <option value="Renta">Renta</option>
+
+                    </select>
+                </div>
+
+
+                <div class="campo">
+                    <label for="filtroEstadoOperacion">Estado</label>
+
+                    <select id="filtroEstadoOperacion">
+
+                        <option value="">Todos</option>
+                        <option value="En proceso">En proceso</option>
+                        <option value="Pendiente de documentación">Pendiente de documentación</option>
+                        <option value="Concluida">Concluida</option>
+                        <option value="Cancelada">Cancelada</option>
+
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LISTADO DE OPERACIONES -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Listado de operaciones</h2>
+                    <p>Consulta el estado y los datos de cada operación inmobiliaria.</p>
+                </div>
+
+                <span class="contador-propiedades" id="contadorOperaciones">
+                    5 operaciones
+                </span>
+
+            </div>
+
+
+            <div class="tabla-contenedor">
+
+                <table id="tablaOperaciones">
+
+                    <thead>
+
+                        <tr>
+                            <th>Clave</th>
+                            <th>Cliente</th>
+                            <th>Propiedad</th>
+                            <th>Tipo</th>
+                            <th>Precio acordado</th>
+                            <th>Fecha de inicio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <!-- OPERACIÓN 001 -->
+                        <tr>
+
+                            <td>OPE001</td>
+
+                            <td>Roberto Sánchez</td>
+
+                            <td>CASA001</td>
+
+                            <td>Venta</td>
+
+                            <td>$2,450,000</td>
+
+                            <td>20/11/2026</td>
+
+                            <td>
+                                <span class="estado pendiente">
+                                    En proceso
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_operacion.html?id=OPE001"
+                                   class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- OPERACIÓN 002 -->
+                        <tr>
+
+                            <td>OPE002</td>
+
+                            <td>Laura Martínez</td>
+
+                            <td>DEP002</td>
+
+                            <td>Renta</td>
+
+                            <td>$9,500 / mes</td>
+
+                            <td>21/11/2026</td>
+
+                            <td>
+                                <span class="estado pendiente">
+                                    En proceso
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_operacion.html?id=OPE002"
+                                   class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- OPERACIÓN 003 -->
+                        <tr>
+
+                            <td>OPE003</td>
+
+                            <td>Gabriela Torres</td>
+
+                            <td>CASA003</td>
+
+                            <td>Venta</td>
+
+                            <td>$1,750,000</td>
+
+                            <td>22/11/2026</td>
+
+                            <td>
+                                <span class="estado pendiente">
+                                    Pendiente de documentación
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_operacion.html?id=OPE003"
+                                   class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- OPERACIÓN 004 -->
+                        <tr>
+
+                            <td>OPE004</td>
+
+                            <td>Andrés Ramírez</td>
+
+                            <td>CASA003</td>
+
+                            <td>Renta</td>
+
+                            <td>$8,000 / mes</td>
+
+                            <td>15/11/2026</td>
+
+                            <td>
+                                <span class="estado disponible">
+                                    Concluida
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_operacion.html?id=OPE004"
+                                   class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- OPERACIÓN 005 -->
+                        <tr>
+
+                            <td>OPE005</td>
+
+                            <td>María López</td>
+
+                            <td>DEP002</td>
+
+                            <td>Venta</td>
+
+                            <td>$1,200,000</td>
+
+                            <td>23/11/2026</td>
+
+                            <td>
+                                <span class="estado cancelado">
+                                    Cancelada
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="det_operacion.html?id=OPE005"
+                                   class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

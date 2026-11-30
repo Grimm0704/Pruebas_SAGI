@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Panel del Asesor</title>
+
+    <link rel="stylesheet" href="/css/asesor.css">
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html" class="activo">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>   
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <button>Cerrar sesión</button>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <section class="encabezado">
+            <h1>Panel del Asesor</h1>
+            <p>Bienvenido a tu espacio de trabajo en SAGI.</p>
+        </section>
+
+
+        <!-- ESTADISTICAS -->
+        <section class="estadisticas">
+
+            <div class="tarjeta">
+                <h3>Propiedades</h3>
+                <p class="numero">18</p>
+                <span>Inmuebles asignados</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Prospectos</h3>
+                <p class="numero">12</p>
+                <span>Clientes interesados</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Citas</h3>
+                <p class="numero">5</p>
+                <span>Visitas programadas</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Operaciones</h3>
+                <p class="numero">4</p>
+                <span>En proceso</span>
+            </div>
+
+        </section>
+
+
+        <!-- ACCESOS RAPIDOS -->
+        <section class="seccion">
+
+            <h2>Accesos rápidos</h2>
+
+            <div class="accesos">
+
+                <a href="../../pages/asesor/reg_propiedad.html" class="acceso">
+                    <h3>Registrar inmueble</h3>
+                    <p>Agregar una nueva propiedad.</p>
+                </a>
+
+                <a href="reg_prospecto.html" class="acceso">
+                    <h3>Registrar prospecto</h3>
+                    <p>Agregar un nuevo cliente interesado.</p>
+                </a>
+
+                <a href="citas.html" class="acceso">
+                    <h3>Programar cita</h3>
+                    <p>Organizar una visita a una propiedad.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROXIMAS CITAS -->
+        <section class="seccion">
+
+            <h2>Próximas citas</h2>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Propiedad</th>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Juan Pérez</td>
+                            <td>Casa001</td>
+                            <td>26/11/2026</td>
+                            <td>10:00 AM</td>
+                            <td><span class="estado pendiente">Pendiente</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>María López</td>
+                            <td>Casa005</td>
+                            <td>26/11/2026</td>
+                            <td>12:00 PM</td>
+                            <td><span class="estado confirmada">Confirmada</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Carlos Ruiz</td>
+                            <td>Casa008</td>
+                            <td>27/11/2026</td>
+                            <td>04:00 PM</td>
+                            <td><span class="estado pendiente">Pendiente</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Dashboard</title>
+
+    <!-- CSS DEL DASHBOARD -->
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+    <!-- CSS DE LEAFLET -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            SAGI
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html" class="active">Inicio</a>
+            <a href="#">Propiedades</a>
+            <a href="#">Clientes</a>
+            <a href="#">Citas</a>
+            <a href="#">Operaciones</a>
+            <a href="#">Reportes</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Administrador</span>
+            <div class="avatar">A</div>
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <div>
+                <h1>Propiedades</h1>
+                <p>Administra y consulta los inmuebles de CasaFast.</p>
+            </div>
+
+            <button class="btn-agregar" type="button">
+                + Registrar propiedad
+            </button>
+
+        </section>
+
+        <!-- ESTADISTICAS -->
+        <section class="estadisticas">
+
+            <article class="estadistica">
+                <h3>Total de propiedades</h3>
+                <p>48</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>Disponibles</h3>
+                <p>32</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>En venta</h3>
+                <p>20</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>En renta</h3>
+                <p>12</p>
+            </article>
+
+        </section>
+
+        <!-- FILTROS -->
+        <section class="filtros">
+
+            <input
+                type="text"
+                placeholder="Buscar propiedad..."
+            >
+
+            <select>
+                <option value="">Todas las operaciones</option>
+                <option value="venta">Venta</option>
+                <option value="renta">Renta</option>
+            </select>
+
+            <select>
+                <option value="">Todos los estados</option>
+                <option value="disponible">Disponible</option>
+                <option value="apartada">Apartada</option>
+                <option value="vendida">Vendida</option>
+                <option value="rentada">Rentada</option>
+            </select>
+
+        </section>
+
+        <!-- MAPA DE PROPIEDADES -->
+        <section class="seccion-mapa">
+
+            <div class="titulo-mapa">
+                <h2>Ubicación de propiedades</h2>
+                <p>Explora los inmuebles registrados en CasaFast.</p>
+            </div>
+
+            <div id="mapa"></div>
+
+        </section>
+
+        <!-- LISTADO DE PROPIEDADES -->
+        <section class="propiedades">
+
+            <h2>Propiedades registradas</h2>
+
+            <div class="grid-propiedades">
+
+                <!-- PROPIEDAD 1 -->
+                <article class="tarjeta">
+
+                    <div class="imagen-propiedad">
+                        <img
+                            src="../../assets/img/propiedades/Casa001/Casa001.jpg"
+                            alt="Casa Montesierra">
+                    </div>
+
+                    <div class="info-propiedad">
+
+                        <span class="estado disponible">Disponible</span>
+
+                        <h3>Casa Montesierra</h3>
+
+                        <p class="ubicacion">Culiacán, Sinaloa</p>
+
+                        <p class="precio">$2,500,000 MXN</p>
+
+                        <div class="detalles">
+                            <span>3 habitaciones</span>
+                            <span>2 baños</span>
+                        </div>
+
+                        <p class="tipo">Operación: Venta</p>
+
+                        <button
+                            class="btn-detalles"
+                            type="button"
+                            onclick="abrirDetalles()">
+                            Ver detalles
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROPIEDAD 2 -->
+                <article class="tarjeta">
+
+                    <div class="imagen-propiedad">
+                        <img
+                            src="../../../assets/img/propiedades/Casa002/Casa002.jpg"
+                            alt="Departamento Cedros">
+                    </div>
+
+                    <div class="info-propiedad">
+
+                        <span class="estado disponible">Disponible</span>
+
+                        <h3>Departamento Cedros</h3>
+
+                        <p class="ubicacion">Culiacán, Sinaloa</p>
+
+                        <p class="precio">$9,000 MXN / mes</p>
+
+                        <div class="detalles">
+                            <span>2 habitaciones</span>
+                            <span>1 baño</span>
+                        </div>
+
+                        <p class="tipo">Operación: Renta</p>
+
+                    </div>
+
+                </article>
+
+                <!-- PROPIEDAD 3 -->
+                <article class="tarjeta">
+
+                    <div class="imagen-propiedad">
+                        <img
+                            src="../../../assets/img/propiedades/Casa003/Casa003.jpg"
+                            alt="Casa Fracc Las Glorias">
+                    </div>
+
+                    <div class="info-propiedad">
+
+                        <span class="estado apartado">Apartada</span>
+
+                        <h3>Casa Fracc Las Glorias</h3>
+
+                        <p class="ubicacion">Navolato, Sinaloa</p>
+
+                        <p class="precio">$1,800,000 MXN</p>
+
+                        <div class="detalles">
+                            <span>3 habitaciones</span>
+                            <span>2 baños</span>
+                        </div>
+
+                        <p class="tipo">Operación: Venta</p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- MODAL DE DETALLES -->
+        <div id="modalDetalles" class="modal">
+
+            <div class="contenido-modal">
+
+                <!-- ENCABEZADO DEL MODAL -->
+                <div class="encabezado-modal">
+
+                    <div>
+                        <h2>Casa Montesierra</h2>
+                        <p>Culiacán, Sinaloa</p>
+                    </div>
+
+                    <button
+                        class="cerrar-modal"
+                        type="button"
+                        onclick="cerrarDetalles()">
+                        &times;
+                    </button>
+
+                </div>
+
+                <!-- GALERIA DE FOTOGRAFIAS -->
+                <div class="galeria-detalles">
+
+                    <img
+                        id="fotoPrincipal"
+                        src="../../../assets/img/propiedades/Casa001/Casa001.jpg"
+                        alt="Fotografía de Casa Montesierra">
+
+                    <button
+                        class="flecha-galeria anterior"
+                        type="button"
+                        onclick="cambiarFoto(-1)">
+                        &#10094;
+                    </button>
+
+                    <button
+                        class="flecha-galeria siguiente"
+                        type="button"
+                        onclick="cambiarFoto(1)">
+                        &#10095;
+                    </button>
+
+                    <div class="contador-fotos" id="contadorFotos">
+                        1 / 4
+                    </div>
+
+                </div>
+
+                <!-- INFORMACION DEL INMUEBLE -->
+                <div class="informacion-modal">
+
+                    <div class="resumen-inmueble">
+
+                        <span class="estado disponible">Disponible</span>
+
+                        <h2>$2,500,000 MXN</h2>
+
+                        <p>Venta de propiedad</p>
+
+                    </div>
+
+                    <!-- DESCRIPCION -->
+                    <section class="seccion-detalle">
+
+                        <h3>Descripción del inmueble</h3>
+
+                        <p>
+                            Casa residencial ubicada en Culiacán, Sinaloa.
+                            Consulta las características y condiciones
+                            del inmueble con el asesor asignado.
+                        </p>
+
+                    </section>
+
+                    <!-- CARACTERISTICAS -->
+                    <section class="seccion-detalle">
+
+                        <h3>Características generales</h3>
+
+                        <div class="datos-inmueble">
+
+                            <div class="dato-inmueble">
+                                <span>Habitaciones</span>
+                                <strong>3</strong>
+                            </div>
+
+                            <div class="dato-inmueble">
+                                <span>Baños</span>
+                                <strong>2</strong>
+                            </div>
+
+                            <div class="dato-inmueble">
+                                <span>Estacionamiento</span>
+                                <strong>No especificado</strong>
+                            </div>
+
+                            <div class="dato-inmueble">
+                                <span>Número de plantas</span>
+                                <strong>No especificado</strong>
+                            </div>
+
+                            <div class="dato-inmueble">
+                                <span>Terreno</span>
+                                <strong>No especificado</strong>
+                            </div>
+
+                            <div class="dato-inmueble">
+                                <span>Construcción</span>
+                                <strong>No especificado</strong>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <!-- EQUIPAMIENTO -->
+                    <section class="seccion-detalle">
+
+                        <h3>Equipamiento y servicios</h3>
+
+                        <ul class="lista-detalles">
+                            <li>Información pendiente de registrar</li>
+                        </ul>
+
+                    </section>
+
+                    <!-- UBICACION -->
+                    <section class="seccion-detalle">
+
+                        <h3>Ubicación</h3>
+
+                        <p>Culiacán, Sinaloa, México</p>
+                        <p>Dirección exacta: No especificada</p>
+
+                    </section>
+
+                    <!-- ASESOR -->
+                    <section class="seccion-detalle">
+
+                        <h3>Asesor inmobiliario</h3>
+
+                        <p>
+                            Información del asesor pendiente de asignación.
+                        </p>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- JAVASCRIPT DE LEAFLET -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- MAPA -->
+    <script src="../../js/mapa.js"></script>
+
+    <!-- DETALLES Y GALERIA -->
+    <script src="../../js/detalles.js"></script>
+
+</body>
+</html>
